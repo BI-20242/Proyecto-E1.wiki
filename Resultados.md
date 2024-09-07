@@ -134,6 +134,7 @@ Los términos como mujeres, hombres y género reflejan preocupaciones sobre la i
 Mujeres empresarias destaca que las mujeres enfrentan barreras para participar plenamente en el sector empresarial. Además, igualdad género y mercado laboral refuerzan la necesidad de crear políticas inclusivas que promuevan la equidad en el empleo y los salarios.
 
 Estrategias Sugeridas:
+
 1.Reducir la brecha de género en el mercado laboral: Dado que brecha género y igualdad género son temas prominentes, la organización debe abogar por políticas que promuevan la igualdad salarial y el acceso equitativo a oportunidades de liderazgo para las mujeres.
 2.Apoyar a las mujeres en el emprendimiento: Con la mención frecuente de mujeres empresarias, la organización podría desarrollar programas que faciliten el acceso a financiamiento y formación para mujeres que deseen iniciar o hacer crecer sus negocios.
 3. Promover la participación política de las mujeres: La palabra política sugiere que los ciudadanos perciben una falta de representación femenina en la toma de decisiones. La organización debería impulsar programas que promuevan la participación política de las mujeres.
