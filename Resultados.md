@@ -19,6 +19,7 @@ Los textos tienen una longitud media de 699 caracteres con una desviación está
 #### **Preprocesamiento de Datos**
 El preprocesamiento de los textos incluye las siguientes etapas:
 - **Tokenización y eliminación de palabras vacías**: Esto es crucial para eliminar ruido en los datos y enfocarse en las palabras clave que aportan valor.
+- **Vectorización utilizando TF-IDF:** Tras limpiar y normalizar los textos, se aplicó la técnica de vectorización TF-IDF (Term Frequency - Inverse Document Frequency) para convertir los textos en representaciones numéricas. TF-IDF asigna un valor a cada palabra basado en su frecuencia en un documento y su rareza en todo el conjunto de datos, lo que permite que las palabras más relevantes (y menos comunes) tengan mayor peso en el modelo de clasificación. Esta representación numérica es esencial para que los algoritmos de aprendizaje automático puedan procesar y clasificar las opiniones de manera eficiente.
 
 Este preprocesamiento permite al modelo trabajar con representaciones más limpias y homogéneas, lo que es fundamental para mejorar la precisión de la clasificación.
 
