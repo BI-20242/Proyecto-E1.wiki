@@ -143,8 +143,10 @@ El análisis de los bigramas refuerza la necesidad de eliminar las barreras de g
 
 
 #### Conclusiones generales:
-El análisis integrado de palabras y bigramas para los ODS 3, 4 y 5 revela áreas clave de intervención que la organización puede abordar para mejorar el bienestar de la población y contribuir al logro de los Objetivos de Desarrollo Sostenible.
+El análisis de palabras y bigramas para los ODS 3, 4 y 5 revela áreas clave de intervención que la organización puede abordar para mejorar el bienestar de la población y contribuir al logro de los Objetivos de Desarrollo Sostenible.
 
 ODS 3: Las áreas prioritarias incluyen mejorar la atención primaria, fortalecer los programas de salud mental y gestionar mejor las enfermedades crónicas.
+
 ODS 4: Es crucial mejorar la calidad de la educación en todos los niveles, capacitar a docentes y líderes escolares, y desarrollar sistemas de evaluación más efectivos.
+
 ODS 5: Se deben reducir las desigualdades de género en el mercado laboral y apoyar a las mujeres empresarias, además de promover su participación política.
