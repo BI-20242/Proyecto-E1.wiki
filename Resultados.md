@@ -8,7 +8,7 @@ El objetivo principal del proyecto es automatizar la clasificación de opiniones
 
 Al clasificar automáticamente estas opiniones, se espera que la organización pueda entender mejor los problemas prioritarios de la población y tomar decisiones más informadas y rápidas. 
 
-#### **2. Exploración de Datos**
+#### **Exploración de Datos**
 Los datos consisten en 4049 opiniones clasificadas en los tres ODS mencionados:
 - **ODS 5 (Igualdad de Género)**: 1451 opiniones (35.8%).
 - **ODS 4 (Educación de Calidad)**: 1354 opiniones (33.4%).
@@ -16,13 +16,13 @@ Los datos consisten en 4049 opiniones clasificadas en los tres ODS mencionados:
 
 Los textos tienen una longitud media de 699 caracteres con una desviación estándar de 228 caracteres. Esto sugiere que la mayoría de las opiniones están dentro de un rango razonablemente compacto en términos de longitud, lo que puede influir en el rendimiento de los modelos de clasificación.
 
-#### **3. Preprocesamiento de Datos**
+#### **Preprocesamiento de Datos**
 El preprocesamiento de los textos incluye las siguientes etapas:
 - **Tokenización y eliminación de palabras vacías**: Esto es crucial para eliminar ruido en los datos y enfocarse en las palabras clave que aportan valor.
 
 Este preprocesamiento permite al modelo trabajar con representaciones más limpias y homogéneas, lo que es fundamental para mejorar la precisión de la clasificación.
 
-#### **4. Modelos Utilizados y su Comparación**
+#### **Modelos utilizados y su comparación**
 
 ##### **Random Forest**
 - **Precisión general**: 97%
@@ -60,7 +60,7 @@ El modelo **CART** tiene la menor precisión de los tres, aunque sigue siendo ú
 
 **Impacto en el negocio**: Este modelo es más interpretativo, lo que lo hace útil para auditorías o explicaciones a usuarios no técnicos. Sin embargo, debido a su precisión relativamente baja, puede no ser la mejor opción para tareas donde se prioriza la exactitud.
 
-#### **5. Análisis de Matriz de Confusión**
+#### **Análisis de matriz de confusión**
 La matriz de confusión de los tres modelos muestra que los errores de clasificación son bajos, pero están presentes:
 - **ODS 5** presenta la mayor confusión, con un 3.08% de opiniones clasificadas erróneamente como ODS 4 en el modelo de Random Forest. 
 - **ODS 4** tiene un 1.87% de confusión hacia ODS 5.
