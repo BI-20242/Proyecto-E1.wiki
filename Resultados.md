@@ -150,3 +150,8 @@ ODS 3: Las áreas prioritarias incluyen mejorar la atención primaria, fortalece
 ODS 4: Es crucial mejorar la calidad de la educación en todos los niveles, capacitar a docentes y líderes escolares, y desarrollar sistemas de evaluación más efectivos.
 
 ODS 5: Se deben reducir las desigualdades de género en el mercado laboral y apoyar a las mujeres empresarias, además de promover su participación política.
+
+
+### **c. Datos de prueba con categoria asignada**
+En el siguiente link se encuentran los datos generados por el modelo Random Forest, modelo que seleccionado por su desempeño.
+Link: [Resultados de archivo Test]( https://github.com/BI-20242/Proyecto-E1/blob/main/data/salida_test.csv) 
