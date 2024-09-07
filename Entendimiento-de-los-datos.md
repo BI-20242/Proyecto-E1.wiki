@@ -44,7 +44,7 @@ Se realizó un análisis de la frecuencia de palabras y bigramas (pares de palab
 Estos resultados reflejan que los temas más discutidos por los ciudadanos están relacionados con la igualdad de género, la atención primaria y la salud mental, lo que coincide con los ODS 5 y 3 respectivamente.
 
 
-### **2. Calidad de los datos**
+#### **2. Calidad de los datos**
 
 La calidad de los datos es un aspecto crítico para asegurar la validez y confiabilidad de los resultados obtenidos. En este análisis se evaluaron diferentes aspectos de la calidad de los datos, como la completitud, unicidad, consistencia y validez de las observaciones.
 
