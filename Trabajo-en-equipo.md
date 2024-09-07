@@ -19,7 +19,7 @@ El equipo trabajó en el desarrollo de un modelo de **Clasificación de Texto Su
    - **Solución planteada**: Se implementaron técnicas de preprocesamiento, como la eliminación de stopwords y la corrección de ortografía. También se descartaron datos irrelevantes para el análisis.
    
 2. **Selección del mejor modelo**: Encontrar el algoritmo más adecuado fue un reto, ya que algunos modelos presentaban un bajo desempeño en ciertas categorías.
-   - **Solución planteada**: Se probaron múltiples modelos, y se realizaron ajustes en los hiperparámetros de cada uno para mejorar su precisión. Finalmente, se eligió SVM por su rendimiento.
+   - **Solución planteada**: Se probaron múltiples modelos, y se realizaron ajustes en los hiperparámetros de cada uno para mejorar su precisión. Finalmente, se eligió Random Forest por su rendimiento.
 
 3. **Coordinación del equipo**: Dada la complejidad del proyecto y los diferentes roles, fue un desafío mantener una coordinación efectiva entre todos los miembros.
    - **Solución planteada**: Se organizaron reuniones semanales de seguimiento para revisar avances y ajustar tareas según las necesidades del proyecto.
