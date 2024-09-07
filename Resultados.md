@@ -1,5 +1,5 @@
 
-### **Análisis de los resultados obtenidos**
+### **a. Análisis de los resultados obtenidos**
 
 El objetivo principal del proyecto es automatizar la clasificación de opiniones ciudadanas en tres categorías basadas en los **Objetivos de Desarrollo Sostenible (ODS)**: 
 - **ODS 3**: Salud y Bienestar.
@@ -60,7 +60,7 @@ El modelo **CART** tiene la menor precisión de los tres, aunque sigue siendo ú
 
 **Impacto en el negocio**: Este modelo es más interpretativo, lo que lo hace útil para auditorías o explicaciones a usuarios no técnicos. Sin embargo, debido a su precisión relativamente baja, puede no ser la mejor opción para tareas donde se prioriza la exactitud.
 
-#### **Análisis de matriz de confusión**
+#### **Análisis de matriz de confusiónde Random Forest**
 La matriz de confusión de los tres modelos muestra que los errores de clasificación son bajos, pero están presentes:
 - **ODS 5** presenta la mayor confusión, con un 3.08% de opiniones clasificadas erróneamente como ODS 4 en el modelo de Random Forest. 
 - **ODS 4** tiene un 1.87% de confusión hacia ODS 5.
@@ -81,7 +81,7 @@ Los modelos entrenados permiten a la organización clasificar automáticamente l
 El uso de modelos de aprendizaje automático, en particular Random Forest, permite a la organización clasificar opiniones con una alta precisión, lo que facilita el logro de los objetivos de negocio relacionados con los ODS 3, 4 y 5. Los resultados obtenidos garantizan que las intervenciones se basen en datos precisos, lo que mejora la eficiencia y efectividad de las acciones tomadas.
 
 
-### Analisis de palabras
+### **b. Analisis de palabras**
 
 Este análisis integra las palabras y bigramas identificados en las nubes correspondientes a los ODS 3, 4 y 5, con el objetivo de proporcionar una visión más profunda de las preocupaciones ciudadanas y sugerir estrategias que la organización puede implementar. A través de la combinación de palabras clave y bigramas, obtenemos un entendimiento claro de los temas prioritarios para la población y cómo estos están relacionados con la consecución de los Objetivos de Desarrollo Sostenible.
 
