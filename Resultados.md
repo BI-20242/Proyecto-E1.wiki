@@ -79,3 +79,71 @@ Los modelos entrenados permiten a la organización clasificar automáticamente l
 
 
 El uso de modelos de aprendizaje automático, en particular Random Forest, permite a la organización clasificar opiniones con una alta precisión, lo que facilita el logro de los objetivos de negocio relacionados con los ODS 3, 4 y 5. Los resultados obtenidos garantizan que las intervenciones se basen en datos precisos, lo que mejora la eficiencia y efectividad de las acciones tomadas.
+
+
+### Analisis de palabras
+
+Este análisis integra las palabras y bigramas identificados en las nubes correspondientes a los ODS 3, 4 y 5, con el objetivo de proporcionar una visión más profunda de las preocupaciones ciudadanas y sugerir estrategias que la organización puede implementar. A través de la combinación de palabras clave y bigramas, obtenemos un entendimiento claro de los temas prioritarios para la población y cómo estos están relacionados con la consecución de los Objetivos de Desarrollo Sostenible.
+
+#### ODS 3: Salud y Bienestar
+Palabras clave:
+Atención, salud, paciente, países, sistema, servicio, médico, mental, enfermedades, calidad.
+
+Bigramas clave:
+Atención primaria, salud mental, enfermedades crónicas, sistema salud, calidad atención.
+
+
+Atención primaria y salud son términos fundamentales en las opiniones sobre el ODS 3. La población está preocupada por la capacidad del sistema de salud para proporcionar atención básica de calidad y gestionar adecuadamente las enfermedades crónicas. El enfoque en salud mental sugiere que el bienestar psicológico es un tema de creciente relevancia, mientras que calidad atención indica que existe un interés en mejorar los estándares de los servicios médicos.
+Los bigramas refuerzan estas preocupaciones, especialmente con la mención de la atención primaria y la salud mental, lo que subraya la necesidad de una intervención en estos ámbitos para mejorar la infraestructura y la eficiencia del sistema de salud.
+
+Estrategias Sugeridas:
+
+1. Reforzar la atención primaria: Dada la repeticion de la frase atención primaria, es necesario invertir en la mejora de los servicios básicos de salud, asegurando que la población tenga acceso a atención médica oportuna y de calidad.
+2. Mejorar la atención en salud mental: El aumento de la mención a salud mental refleja una preocupación creciente que la organización debería abordar mediante la creación de programas de apoyo psicológico y campañas de sensibilización.
+3.Enfocarse en las enfermedades crónicas: Dado que la calidad de atención y la gestión de enfermedades crónicas son temas recurrentes, la organización podría diseñar programas específicos para el seguimiento de enfermedades a largo plazo y la capacitación de profesionales médicos en este campo.
+
+La salud es una prioridad para la población, y mejorar el acceso a atención primaria, así como la atención a salud mental y enfermedades crónicas, asegurará que el sistema de salud responda mejor a las necesidades de la ciudadanía. Estas intervenciones facilitarán el logro del ODS 3.
+
+
+#### ODS 4: Educación de Calidad
+Palabras clave:
+Escuela, estudiante, educación, docente, aprendizaje, evaluación, nivel, programa.
+
+Bigramas clave:
+Educación secundaria, educación superior, sistema educativo, desarrollo profesional, líderes escolares.
+
+Las palabras clave como escuela, estudiante y educación sugieren que la calidad de la enseñanza y el acceso a la educación son preocupaciones centrales para los ciudadanos. La aparición de docente y aprendizaje indica que existe un enfoque en mejorar la enseñanza y el rendimiento de los estudiantes.
+Los bigramas como educación secundaria, educación superior y desarrollo profesional refuerzan la importancia de la formación en niveles más avanzados y la necesidad de preparar a los estudiantes para el mercado laboral. El sistema educativo en su conjunto también es objeto de preocupación, lo que sugiere que se perciben problemas estructurales en la organización y gestión de la educación.
+
+Estrategias Sugeridas:
+
+1. Capacitar a los docentes y líderes escolares: Con el énfasis en docentes y líderes escolares, la organización debe implementar programas de formación continua para mejorar las competencias pedagógicas y de gestión de los líderes educativos.
+2. Fortalecer la educación secundaria y superior: Los términos educación secundaria y educación superior destacan la necesidad de mejorar la calidad de la enseñanza en estos niveles. Se sugiere diseñar programas que preparen mejor a los estudiantes para los retos académicos y laborales.
+3. Desarrollar sistemas de evaluación más efectivos: La palabra evaluación sugiere que los ciudadanos no están satisfechos con los sistemas actuales. La organización podría rediseñar los métodos de evaluación para medir de manera más precisa el progreso y las habilidades de los estudiantes.
+
+Mejorar la calidad de la educación en todos los niveles y ofrecer oportunidades de desarrollo profesional tanto para estudiantes como para docentes ayudará a cerrar las brechas educativas y contribuirá al cumplimiento del ODS 4. Al abordar estas preocupaciones, la organización estará mejorando la preparación académica y profesional de los estudiantes.
+
+#### ODS 5: Igualdad de Género
+Palabras clave:
+Mujeres, hombres, género, igualdad, trabajo, política, derechos, brecha, participación.
+
+Bigramas clave:
+Hombres mujeres, brecha género, igualdad género, mujeres empresarias, mercado laboral.
+
+Los términos como mujeres, hombres y género reflejan preocupaciones sobre la igualdad de género y la necesidad de cerrar la brecha de género, especialmente en el ámbito laboral. El bigrama hombres mujeres sugiere que las comparaciones entre ambos géneros en términos de acceso a oportunidades y derechos son un tema de debate central.
+Mujeres empresarias destaca que las mujeres enfrentan barreras para participar plenamente en el sector empresarial. Además, igualdad género y mercado laboral refuerzan la necesidad de crear políticas inclusivas que promuevan la equidad en el empleo y los salarios.
+
+Estrategias Sugeridas:
+1.Reducir la brecha de género en el mercado laboral: Dado que brecha género y igualdad género son temas prominentes, la organización debe abogar por políticas que promuevan la igualdad salarial y el acceso equitativo a oportunidades de liderazgo para las mujeres.
+2.Apoyar a las mujeres en el emprendimiento: Con la mención frecuente de mujeres empresarias, la organización podría desarrollar programas que faciliten el acceso a financiamiento y formación para mujeres que deseen iniciar o hacer crecer sus negocios.
+3. Promover la participación política de las mujeres: La palabra política sugiere que los ciudadanos perciben una falta de representación femenina en la toma de decisiones. La organización debería impulsar programas que promuevan la participación política de las mujeres.
+
+El análisis de los bigramas refuerza la necesidad de eliminar las barreras de género en el trabajo y el emprendimiento. Abordar la brecha de género y promover la igualdad en el mercado laboral contribuirá directamente al cumplimiento del ODS 5, mejorando la equidad de género en todos los niveles.
+
+
+#### Conclusiones generales:
+El análisis integrado de palabras y bigramas para los ODS 3, 4 y 5 revela áreas clave de intervención que la organización puede abordar para mejorar el bienestar de la población y contribuir al logro de los Objetivos de Desarrollo Sostenible.
+
+ODS 3: Las áreas prioritarias incluyen mejorar la atención primaria, fortalecer los programas de salud mental y gestionar mejor las enfermedades crónicas.
+ODS 4: Es crucial mejorar la calidad de la educación en todos los niveles, capacitar a docentes y líderes escolares, y desarrollar sistemas de evaluación más efectivos.
+ODS 5: Se deben reducir las desigualdades de género en el mercado laboral y apoyar a las mujeres empresarias, además de promover su participación política.
