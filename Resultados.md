@@ -68,15 +68,14 @@ La matriz de confusión de los tres modelos muestra que los errores de clasifica
 
 Aunque los errores son bajos, es importante tener en cuenta que la mayor confusión ocurre entre ODS 4 y ODS 5, lo que podría indicar que los textos relacionados con estos dos objetivos tienen palabras clave o temas en común. Esto podría requerir ajustes adicionales en el preprocesamiento o el uso de modelos más complejos para reducir la confusión entre estas clases.
 
-#### **Modelo seleccionado**
-Decidimos utilizar Random Forest como modelo principal debido a su capacidad para manejar grandes volúmenes de datos textuales y su robustez frente al sobreajuste, lo que lo convierte en una opción confiable para clasificar las opiniones ciudadanas relacionadas con los ODS. Este modelo ofrece una alta precisión (97%), manteniendo un equilibrio excelente entre la precisión y el recall en todas las categorías de los ODS. Además, Random Forest puede manejar la complejidad inherente a los datos textuales, ya que combina múltiples árboles de decisión, lo que mejora la generalización del modelo y reduce el riesgo de clasificaciones erróneas. Su rendimiento superior en comparación con otros modelos probados, como KNN y CART, justifica su elección para garantizar predicciones más precisas y consistentes, lo que es fundamental para tomar decisiones basadas en datos en el contexto de la organización.
-
-#### **Contribución a los Objetivos del Negocio**
+#### **Contribución a los objetivos del negocio**
 Los modelos entrenados permiten a la organización clasificar automáticamente las opiniones ciudadanas con una precisión superior al 90% en todos los casos. Esto tiene varias implicaciones directas para el negocio:
 1. **Optimización de recursos**: La clasificación automática reduce significativamente el tiempo y los recursos humanos necesarios para procesar grandes volúmenes de texto.
 2. **Toma de decisiones más rápida**: Al identificar automáticamente los temas críticos relacionados con los ODS, la organización puede priorizar las áreas de intervención (salud, educación, igualdad de género) y tomar decisiones más informadas.
 3. **Adaptabilidad**: El modelo de Random Forest, en particular, se puede reentrenar fácilmente con nuevos datos, lo que asegura que las decisiones sigan siendo precisas a lo largo del tiempo.
 
+#### **Modelo seleccionado**
+Decidimos utilizar Random Forest como modelo principal debido a su capacidad para manejar grandes volúmenes de datos textuales y su robustez frente al sobreajuste, lo que lo convierte en una opción confiable para clasificar las opiniones ciudadanas relacionadas con los ODS. Este modelo ofrece una alta precisión (97%), manteniendo un equilibrio excelente entre la precisión y el recall en todas las categorías de los ODS. Además, Random Forest puede manejar la complejidad inherente a los datos textuales, ya que combina múltiples árboles de decisión, lo que mejora la generalización del modelo y reduce el riesgo de clasificaciones erróneas. Su rendimiento superior en comparación con otros modelos probados, como KNN y CART, justifica su elección para garantizar predicciones más precisas y consistentes, lo que es fundamental para tomar decisiones basadas en datos en el contexto de la organización.
 
 El uso de modelos de aprendizaje automático, en particular Random Forest, permite a la organización clasificar opiniones con una alta precisión, lo que facilita el logro de los objetivos de negocio relacionados con los ODS 3, 4 y 5. Los resultados obtenidos garantizan que las intervenciones se basen en datos precisos, lo que mejora la eficiencia y efectividad de las acciones tomadas.
 
