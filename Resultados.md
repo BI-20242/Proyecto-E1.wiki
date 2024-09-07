@@ -71,7 +71,7 @@ Aunque los errores son bajos, es importante tener en cuenta que la mayor confusi
 
 Para este proyecto, el **F1-Score** es la métrica más relevante porque asegura un equilibrio entre la precisión (evitar falsas clasificaciones) y el recall (identificar correctamente las opiniones críticas).
 
-#### **6. Contribución a los Objetivos del Negocio**
+#### **Contribución a los Objetivos del Negocio**
 Los modelos entrenados permiten a la organización clasificar automáticamente las opiniones ciudadanas con una precisión superior al 90% en todos los casos. Esto tiene varias implicaciones directas para el negocio:
 1. **Optimización de recursos**: La clasificación automática reduce significativamente el tiempo y los recursos humanos necesarios para procesar grandes volúmenes de texto.
 2. **Toma de decisiones más rápida**: Al identificar automáticamente los temas críticos relacionados con los ODS, la organización puede priorizar las áreas de intervención (salud, educación, igualdad de género) y tomar decisiones más informadas.
