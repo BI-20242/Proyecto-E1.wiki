@@ -50,7 +50,7 @@ La calidad de los datos es un aspecto crítico para asegurar la validez y confia
 
 #### Completitud
 
-    Valores nulos: No se encontraron valores nulos en ninguna de las columnas (Textos_espanol y sdg). Esto asegura que el dataset está completo, es decir, no hay registros faltantes ni en las opiniones ni en la clasificación de los ODS.
+Valores nulos: No se encontraron valores nulos en ninguna de las columnas (Textos_espanol y sdg). Esto asegura que el dataset está completo, es decir, no hay registros faltantes ni en las opiniones ni en la clasificación de los ODS.
 
 #### Unicidad
 
